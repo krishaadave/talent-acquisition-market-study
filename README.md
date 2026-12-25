@@ -6,6 +6,8 @@
 >
 > A hand-coded study of 75 live talent acquisition postings, a draft screening rubric weighted to what employers actually ask for, and an audit of what the postings themselves leave out.
 
+> **Data: real and public.** 75 live job postings collected on 25 December 2026 from public job boards and company career pages. Every posting's URL is a column in the dataset, so any row can be checked. Nothing here is simulated.
+
 ![What 75 live postings ask for](market-requirements.png)
 
 ## The problem
