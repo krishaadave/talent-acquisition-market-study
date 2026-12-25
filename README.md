@@ -45,13 +45,13 @@ The craft words are almost absent from the postings themselves: Boolean search 0
 
 ```mermaid
 flowchart LR
-  A[75 live postings<br/>from 12 public sources] --> B[De-duplicate<br/>by body text]
-  B --> C[Code each posting<br/>against a 50-term dictionary]
-  C --> D[Requirement frequency table<br/>50 terms, 6 groups]
-  C --> E[Job-ad audit<br/>salary, timeline, freshers]
-  D --> F[Screening scorecard<br/>7 criteria, weighted to 100]
-  D --> G[Boolean library<br/>4 strings by title]
-  E --> H[What a posting that converts does]
+  A[75 live postings] --> B[De-duplicate]
+  B --> C[Code 50 terms]
+  C --> D[Frequency table]
+  C --> E[Job-ad audit]
+  D --> F[Scorecard /100]
+  D --> G[4 Boolean strings]
+  E --> H[Rewrite standard]
 classDef data fill:#0B1F2A,color:#FFFFFF,stroke:none
 classDef proc fill:#1B9AAA,color:#FFFFFF,stroke:none
 classDef out fill:#FF4D2E,color:#FFFFFF,stroke:none
@@ -67,7 +67,7 @@ class D,E,F,G,H out
 | --- | --- |
 | `talent-acquisition-market-study.pdf` | The study: method, frequencies, scorecard, job-ad audit, Boolean library |
 | `ta-postings-dataset-75-postings.xlsx` | One row per posting with every coded field and the source URL, plus the frequency table and a blank scorecard |
-| `charts/market-requirements.png` | The requirement frequency chart |
+| `market-requirements.png` | The requirement frequency chart |
 
 ## Limitations
 
