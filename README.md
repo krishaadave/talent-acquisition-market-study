@@ -4,7 +4,7 @@
 
 > ## 10 of 75 postings publish a salary. 0 of 75 promise a reply.
 >
-> A hand-coded study of 75 live talent acquisition postings, a screening scorecard weighted to what employers actually ask for, and an audit of what the postings themselves leave out.
+> A hand-coded study of 75 live talent acquisition postings, a draft screening rubric weighted to what employers actually ask for, and an audit of what the postings themselves leave out.
 
 ![What 75 live postings ask for](market-requirements.png)
 
@@ -18,7 +18,8 @@ Job seekers are told to fill a CV with keywords, and recruiters are told to read
 - Removed duplicate copies of the same posting by comparing body text, so each row is one distinct role.
 - Read every posting in full and coded it against a 50-term dictionary in six groups. A term counts once per posting, however often it appears.
 - Coded stated experience, whether a salary is published, whether freshers are welcome, equal-opportunity statements, response promises, word counts and bullet counts.
-- Turned the frequency table into a seven-criterion scorecard weighted to 100, and wrote four Boolean strings for the titles that recur.
+- Turned the frequency table into a seven-criterion draft rubric weighted to 100, and wrote four Boolean strings for the titles that recur.
+- Every row is in the dataset with its source URL, so any count in this README can be checked; inclusion and de-duplication rules are written into the study.
 
 ## Results
 
